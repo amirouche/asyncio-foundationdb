@@ -59,9 +59,10 @@ empty one and leaves keys behind.
 
 1. Set `version` in `pyproject.toml`, run `make lock`, and add the changelog
    entry in `README.md`.
-2. Commit to `main` and push.
-3. Tag that commit `v<version>`, matching `pyproject.toml` exactly, and push the
-   tag.
+2. Merge the change into `main` through a pull request; direct pushes are
+   rejected.
+3. Tag the merged commit on `main` as `v<version>`, matching `pyproject.toml`
+   exactly, and push the tag.
 
 The `Release` workflow checks that the tag is on `main`, builds the sdist and
 wheels, and publishes to PyPI. The package version comes from `pyproject.toml`,
