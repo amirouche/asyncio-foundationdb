@@ -49,8 +49,8 @@ FoundationDB sources into `fdb-source/`.
 
 ## Continuous integration
 
-Every push runs `readme.py` and then `make check` on CPython 3.9 to 3.14,
-free-threaded 3.14t, and PyPy 3.9 to 3.11.
+Every push runs `readme.py` and then `make check` on CPython 3.9 to 3.15,
+free-threaded 3.14t and 3.15t, and PyPy 3.9 to 3.11.
 
 **Warning:** run `readme.py` only against a throwaway database. It expects an
 empty one and leaves keys behind.
