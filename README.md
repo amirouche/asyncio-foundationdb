@@ -111,6 +111,20 @@ asyncio.run(readme())
 
 ## ChangeLog
 
+### v0.13.3
+
+#### CI
+
+- Test CPython 3.15, free-threaded 3.15t and PyPy 3.12
+- Run the Python 3.9 jobs on `ubuntu-24.04`
+
+#### Packaging and development
+
+- Add Python version classifiers
+- `requirements.txt` no longer lists the project itself
+- Fix makefile targets, and rewrite `HACKING.md`
+- Isolate each test-runner process in its own FDB subspace
+
 ### v0.13.2
 
 #### CI
