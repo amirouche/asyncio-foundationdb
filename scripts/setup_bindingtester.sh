@@ -2,7 +2,7 @@
 #
 # setup_bindingtester.sh — Clone FDB source and register `found` as a tester
 #
-# Expected to be run via `poetry run` so that the virtualenv is active
+# Expected to be run via `uv run` so that the virtualenv is active
 # and `fdb` (foundationdb) is already installed as a project dependency.
 #
 set -euo pipefail
