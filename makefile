@@ -71,7 +71,7 @@ xxx: ## Things that require attention
 	@grep -nR --color=always --before-context=2 --after-context=2 XXX $(MAIN)
 
 serve: ## Run the server
-	uvicorn --reload --lifespan on --log-level warning --reload $(MAIN).vnstore:server
+	uv run uvicorn --reload --lifespan on --log-level warning $(MAIN).ext.vnstore.server:server
 
 lock: ## Lock dependencies
 	uv lock
