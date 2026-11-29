@@ -1,4 +1,4 @@
-PHONY: help doc
+PHONY: help
 
 MAIN=found
 
@@ -60,10 +60,6 @@ check-coverage: ## Code coverage
 
 lint: ## Lint the code
 	uv run ruff check $(MAIN)
-
-doc: ## Build the documentation
-	cd doc && make html
-	@echo "\033[95m\n\nBuild successful! View the docs homepage at doc/build/html/index.html.\n\032[0m"
 
 clean: ## Clean up
 	git clean -fX
