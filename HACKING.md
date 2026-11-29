@@ -54,3 +54,15 @@ free-threaded 3.14t, and PyPy 3.9 to 3.11.
 
 **Warning:** run `readme.py` only against a throwaway database. It expects an
 empty one and leaves keys behind.
+
+## Releasing
+
+1. Set `version` in `pyproject.toml`, run `make lock`, and add the changelog
+   entry in `README.md`.
+2. Commit to `main` and push.
+3. Tag that commit `v<version>`, matching `pyproject.toml` exactly, and push the
+   tag.
+
+The `Release` workflow checks that the tag is on `main`, builds the sdist and
+wheels, and publishes to PyPI. The package version comes from `pyproject.toml`,
+not from the tag.
