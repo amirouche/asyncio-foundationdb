@@ -1,6 +1,6 @@
 [project]
 name = "asyncio-foundationdb"
-version = "0.13.0"
+version = "0.13.3"
 description = "FoundationDB drivers for asyncio"
 readme = "README.md"
 license = {text = "Apache-2.0"}
