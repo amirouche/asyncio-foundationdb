@@ -75,7 +75,7 @@ serve: ## Run the server
 
 lock: ## Lock dependencies
 	uv lock
-	uv export --no-dev > requirements.txt
+	uv export --no-dev --no-emit-project > requirements.txt
 	uv export --only-group dev > requirements.dev.txt
 
 _format:
