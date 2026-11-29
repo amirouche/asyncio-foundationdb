@@ -49,6 +49,9 @@ jobs:
           - python-version: "pypy-3.11"
             os: ubuntu-latest
             python_gil: "1"
+          - python-version: "pypy-3.12"
+            os: ubuntu-latest
+            python_gil: "1"
     env:
       PYTHON_GIL: ${{ matrix.python_gil }}
     runs-on: ${{ matrix.os }}
