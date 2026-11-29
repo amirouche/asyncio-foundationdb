@@ -14,7 +14,7 @@ jobs:
       matrix:
         include:
           - python-version: "3.9"
-            os: ubuntu-latest
+            os: ubuntu-24.04
             python_gil: "1"
           - python-version: "3.10"
             os: ubuntu-latest
