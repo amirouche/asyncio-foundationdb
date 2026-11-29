@@ -13,12 +13,13 @@ env:
 
 jobs:
   binding-tester:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
         include:
           - python-version: "3.9"
+            os: ubuntu-24.04
             python_gil: "1"
           - python-version: "3.10"
             python_gil: "1"
